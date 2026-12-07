@@ -7,9 +7,12 @@ formula-based analysis, PivotTables, PivotCharts, KPI reporting, and
 interactive slicers.
 
 ## Dashboard Preview
+<h2>Dashboard Preview</h2>
 
-![Banking & Loan Analysis Dashboard](<img width="1296" height="640" alt="Dashboard" src="https://github.com/user-attachments/assets/ac5d9fde-d612-465e-bc9b-28da4207861e" />
-)
+<p align="center">
+  <img src="<img width="1296" height="640" alt="Dashboard" src="https://github.com/user-attachments/assets/8cc0ddc2-edd5-4f4c-a39f-e76074006c30" />
+" alt="Banking Loan Analysis Dashboard" width="100%">
+</p>
 
 ## Project Overview
 
