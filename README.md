@@ -6,12 +6,6 @@ applications. The project demonstrates data cleaning, transformation,
 formula-based analysis, PivotTables, PivotCharts, KPI reporting, and
 interactive slicers.
 
-<h2>Dashboard Preview</h2>
-
-<p align="center">
-  <img src="<img width="1296" height="640" alt="Screenshot 2026-12-06 190213" src="https://github.com/user-attachments/assets/f7d81d0d-2449-4c01-821e-6ba070f1d275" />
-" alt="Banking Loan Analysis Dashboard" width="100%">
-</p>
 ## Project Overview
 
 The dashboard helps explore loan application performance across approval
